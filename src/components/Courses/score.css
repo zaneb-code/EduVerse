@@ -1,0 +1,33 @@
+
+.congratulation-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; 
+  background-color: black;
+  color: white;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+}
+
+
+.message-container {
+  border: 3px solid #FFD700; 
+  padding: 30px;
+  background-color: rgba(0, 0, 0, 0.7); 
+  border-radius: 10px;
+}
+
+
+.congratulation-text {
+  font-size: 3rem;
+  color: #FFD700; 
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+
+.score-text {
+  font-size: 2rem;
+  color: #ffffff;
+}

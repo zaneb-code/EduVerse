@@ -1,0 +1,312 @@
+
+/*intro-vr--------------------*/
+.content {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    color: white;
+    font-family: 'Arial', sans-serif;
+    min-height: 100vh;
+}
+
+.content {
+    margin-left: 50px; /* Push content slightly from the left edge */
+    padding-top: 50px;
+}
+
+.page-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+.page-title span {
+    color: #00ff99;
+    font-weight: bold;
+}
+
+.lesson-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 90%; /* Optional: controls list width */
+}
+
+.lesson-item {
+    background-color: #111;
+    border: 1px solid #333;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.lesson-item span {
+    font-size: 18px;
+}
+
+.lesson-item button {
+    background-color: #00ff99;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.lesson-item button:hover {
+    background-color: #00cc77;
+}
+/*vr-unity---------------------------*/
+.unity-content {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    color: white;
+    font-family: 'Arial', sans-serif;
+    min-height: 100vh;
+}
+
+.unity-content {
+    margin-left: 50px;
+    padding-top: 50px;
+}
+
+.unity-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+.unity-title span {
+    color: #00ff99;
+    font-weight: bold;
+}
+
+.unity-lesson-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 90%;
+}
+
+.unity-lesson-item {
+    background-color: #111;
+    border: 1px solid #333;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.unity-lesson-item span {
+    font-size: 18px;
+}
+
+.unity-lesson-item button {
+    background-color: #00ff99;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.unity-lesson-item button:hover {
+    background-color: #00cc77;
+}
+/*interaction-design-------------------*/
+.interaction-content {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    color: white;
+    font-family: 'Arial', sans-serif;
+    min-height: 100vh;
+}
+
+.interaction-content {
+    margin-left: 50px;
+    padding-top: 50px;
+}
+
+.interaction-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+.interaction-title span {
+    color: #00ff99;
+    font-weight: bold;
+}
+
+.interaction-lesson-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 90%;
+}
+
+.interaction-lesson-item {
+    background-color: #111;
+    border: 1px solid #333;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.interaction-lesson-item span {
+    font-size: 18px;
+}
+
+.interaction-lesson-item button {
+    background-color: #00ff99;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.interaction-lesson-item button:hover {
+    background-color: #00cc77;
+}
+
+/*vr hardware and software-------------------*/
+.hardware-content {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    color: white;
+    font-family: 'Arial', sans-serif;
+    min-height: 100vh;
+}
+
+.hardware-content {
+    margin-left: 50px;
+    padding-top: 50px;
+}
+
+.hardware-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+.hardware-title span {
+    color: #00ff99;
+    font-weight: bold;
+}
+
+.hardware-lesson-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 90%;
+}
+
+.hardware-lesson-item {
+    background-color: #111;
+    border: 1px solid #333;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hardware-lesson-item span {
+    font-size: 18px;
+}
+
+.hardware-lesson-item button {
+    background-color: #00ff99;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.hardware-lesson-item button:hover {
+    background-color: #00cc77;
+}
+/*modeling and animation --------------*/
+.modeling-content  {
+    margin: 0;
+    padding: 0;
+    background-color: #000;
+    color: white;
+    font-family: 'Arial', sans-serif;
+    min-height: 100vh;
+}
+
+.modeling-content {
+    margin-left: 50px;
+    padding-top: 50px;
+}
+
+.modeling-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+.modeling-title span {
+    color: #00ff99;
+    font-weight: bold;
+}
+
+.modeling-lesson-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 90%;
+}
+
+.modeling-lesson-item {
+    background-color: #111;
+    border: 1px solid #333;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.modeling-lesson-item span {
+    font-size: 18px;
+}
+
+.modeling-lesson-item button {
+    background-color: #00ff99;
+    color: #000;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.modeling-lesson-item button:hover {
+    background-color: #00cc77;
+}
